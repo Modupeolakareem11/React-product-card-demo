@@ -1,6 +1,6 @@
 Responsive Product Card Component
 
-A modern, responsive, and accessible product card component built with **React**, **TypeScript**, and **Tailwind CSS**. This project was developed as part of a frontend engineering assessment to demonstrate component design, accessibility best practices, and responsive UI development.
+A modern, responsive, and accessible product card component built with React, TypeScript, and Tailwind CSS. This project was developed as part of a frontend engineering assessment to demonstrate component design, accessibility best practices, and responsive UI development.
 
 Assessment Requirements
 
@@ -58,7 +58,7 @@ src/
 Clone the repository
 
 bash
-git clone https://github.com/yourusername/react-product-card-demo.git
+git clone https://github.com/modupeolakareem11/react-product-card-demo.git
 
 
 Navigate into the project
